@@ -1,4 +1,4 @@
-# malware
+# Discriminant
 
 ## Objectives
 
