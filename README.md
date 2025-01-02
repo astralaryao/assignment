@@ -1,4 +1,4 @@
-# Discriminant
+# CheatSheets
 
 ## Objectives
 
